@@ -1,0 +1,9 @@
+.codewhale/
+nssm-2.24-101-g897c7ad/
+nssm-2.24-101-g897c7ad.zip
+*.user
+*.suo
+Debug/
+Release/
+x64/
+*.aps
