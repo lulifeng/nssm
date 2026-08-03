@@ -7,3 +7,5 @@ Debug/
 Release/
 x64/
 *.aps
+win32/
+win64/
