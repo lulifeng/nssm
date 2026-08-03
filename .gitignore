@@ -9,3 +9,14 @@ x64/
 *.aps
 win32/
 win64/
+add_zh.ps1
+add_zh_mc.ps1
+
+# Build artifacts
+src/messages.h
+src/messages.rc
+src/MSG*.bin
+src/version.h
+src/.vs/
+*.vcxproj*
+*.sln
