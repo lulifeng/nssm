@@ -29,3 +29,4 @@ messages.h
 messages.rc
 MSG*.bin
 version.h
+AGENTS.md
