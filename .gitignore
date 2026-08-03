@@ -13,10 +13,19 @@ add_zh.ps1
 add_zh_mc.ps1
 
 # Build artifacts
-src/messages.h
-src/messages.rc
-src/MSG*.bin
-src/version.h
-src/.vs/
 *.vcxproj*
 *.sln
+
+# Build output directories
+out/
+tmp/
+Backup/
+.vs/
+*.aps
+UpgradeLog.htm
+*.vcxproj*
+*.sln
+messages.h
+messages.rc
+MSG*.bin
+version.h
